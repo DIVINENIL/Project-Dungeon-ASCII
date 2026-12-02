@@ -67,8 +67,8 @@ Sanity ลดจาก: HP < 30%, Stamina หมด, นักเวทที่
 ## โครงสร้างไฟล์
 ```
 Main.py        Loop หลัก, UI, ASCII Art, Inventory menu
-Models.py      Character, Monster, Item, Skill, สูตรคำนวณ (ไม่มี I/O)
-Events.py      แผนที่สุ่ม, Event, กับดัก, ภาพหลอน, Combat
+Model.py      Character, Monster, Item, Skill, สูตรคำนวณ (ไม่มี I/O)
+Event.py      แผนที่สุ่ม, Event, กับดัก, ภาพหลอน, Combat
 TestGame.py   Unit test ด้วย pytest
 ```
 
