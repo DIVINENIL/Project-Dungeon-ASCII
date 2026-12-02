@@ -20,7 +20,7 @@
 ```bash
 git clone https://github.com/DIVINENIL/Project-Dungeon-ASCII.git
 cd Project-Dungeon-ASCII
-python main.py          # ต้องใช้ Python 3.8+
+python Main.py          # ต้องใช้ Python 3.8+
 ```
 ถ้าตัวอักษรไทยเพี้ยนบน Windows ให้ใช้ Windows Terminal หรือรัน `chcp 65001` ก่อน
 
@@ -66,15 +66,15 @@ Sanity ลดจาก: HP < 30%, Stamina หมด, นักเวทที่
 
 ## โครงสร้างไฟล์
 ```
-main.py        Loop หลัก, UI, ASCII Art, Inventory menu
-models.py      Character, Monster, Item, Skill, สูตรคำนวณ (ไม่มี I/O)
-events.py      แผนที่สุ่ม, Event, กับดัก, ภาพหลอน, Combat
-test_game.py   Unit test ด้วย pytest
+Main.py        Loop หลัก, UI, ASCII Art, Inventory menu
+Models.py      Character, Monster, Item, Skill, สูตรคำนวณ (ไม่มี I/O)
+Events.py      แผนที่สุ่ม, Event, กับดัก, ภาพหลอน, Combat
+TestGame.py   Unit test ด้วย pytest
 ```
 
 ## ทดสอบ
 ```bash
-pip install -r requirements.txt
+pip install -r Requirements.txt
 pytest
 ```
 ครอบคลุม: ดาเมจ, Passive ทั้ง 6, การสวมใส่ไอเทม, Inventory, เงื่อนไข Sanity ติดลบ, เงื่อนไขชนะ
